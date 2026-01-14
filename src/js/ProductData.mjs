@@ -1,3 +1,4 @@
+
 function convertToJson(res) {
   if (res.ok) {
     return res.json();
@@ -21,3 +22,4 @@ export default class ProductData {
     return products.find((item) => item.Id === id);
   }
 }
+
